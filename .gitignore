@@ -1,0 +1,101 @@
+# Dependencies
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase
+firebase-debug.log
+.firebase/
+firebase-key.json
+serviceAccountKey.json
+
+# Database
+*.sqlite
+*.sqlite3
+.mongodb/
+dump/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.eslintcache
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build & Dist
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.coverage
+*.lcov
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# User uploads (sensitive data)
+public/uploads/
+public/upload/
+uploads/
+upload/
+public/uploads/profiles/*
+public/uploads/reports/*
+uploads/profiles/*
+uploads/reports/*
+!public/uploads/.gitkeep
+!uploads/.gitkeep
+
+# Docs/drawings
+docs/*/
+*.drawio
+
+# OS temp files
+._*
+.AppleDouble
+.LSOverride
+Icon
+
+# IDE temp files
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Package manager locks (optional - uncomment if desired)
+# package-lock.json
+# yarn.lock

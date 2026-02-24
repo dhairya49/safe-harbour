@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHarbour</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <a href="home.html">SafeHarbour</a>
+        </div>
+        <ul class="navbar-nav">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contactus.html">ContactUs</a></li>
+            <li><a href="nearbydoc.html">Nearby Doctors</a></li>
+            <li><a href="nearbyhospital.html">Nearby Hospitals</a></li>
+            <li><a href="myprofile.html">My Profile</a></li>
+           
+        </ul>
+    </nav>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHarbour</title>
+    <style>
+        
+    .trust-card {
+    background: rgba(255, 255, 255, 0.1); /* Light transparent background */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 450px;
+    position: absolute;
+    left: 2%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: black;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            text-align: justify;
+            background: url('https://source.unsplash.com/1600x900/?abstract,technology') no-repeat center center/cover;
+            position: relative;
+            padding: 20px;
+        }
+
+        .hero::after {
+            z-index: -3;    
+            content: "";
+            position: absolute;
+            top: 50%;
+            right: 10%;
+            width: 100%;
+            height: 100%;
+            
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 400px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin: 10px 0 20px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .buttons a {
+            text-decoration: none;
+            color: white;
+            border: 2px solid #38bdf8;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .buttons a:hover {
+            background: #38bdf8;
+            color: black;
+        }
+
+
+        .navbar {
+    
+    background: linear-gradient(90deg, #000000, #020a00);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px 8px 0 0; /* Only top corners rounded */
+    flex-wrap: wrap;
+}
+
+.navbar-brand a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-nav li {
+    position: relative;
+}
+
+.navbar-nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+    background: #f0f0f0;
+    color: #4a148c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-nav a:hover,
+.navbar-nav a:focus {
+    color: #ffffff;
+    background: #7b1fa2;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #ab47bc;
+    transition: width 0.3s;
+}
+
+.navbar-nav a:hover::after {
+    width: 100%;
+}
+
+.header {
+    text-align: center;
+}
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: black;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+        .hero {
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start; /* Align content to the left */
+    align-items: center;
+    text-align: left;
+    background: url('sa.jpg') no-repeat center center/cover;
+    position: relative;
+    padding: 20px;
+}
+
+.hero-content {
+    position: absolute;
+    left: 2%;  /* Moves it further left */
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 350px;
+}
+
+.hero-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+
+        .hero h2 {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin: 10px 0 20px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .buttons a {
+            text-decoration: none;
+            color: white;
+            border: 2px solid #38bdf8;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .buttons a:hover {
+            background: #FFFFFF;
+            color: black;
+        }
+
+
+        .navbar {
+    
+    background: linear-gradient(90deg, #000000, #020a00);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px 8px 0 0; /* Only top corners rounded */
+    flex-wrap: wrap;
+}
+
+.navbar-brand a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-nav li {
+    position: relative;
+}
+
+.navbar-nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+    background: #f0f0f0;
+    color: #4a148c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-nav a:hover,
+.navbar-nav a:focus {
+    color: #ffffff;
+    background: #7b1fa2;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #ab47bc;
+    transition: width 0.3s;
+}
+
+.navbar-nav a:hover::after {
+    width: 100%;
+}
+
+.header {
+    text-align: center;
+}
+/* Black box styling */
+.black-box {
+    background: black;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 450px;
+    position: absolute;
+    left: 2%;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white; /* Ensure text is visible */
+}
+.hero-content {
+    text-align: center;
+}
+        .footer {
+            background: linear-gradient(90deg, #000000, #020a00);
+            color: #ffffff;
+            padding: 40px 0 20px;
+            position: relative;
+            margin-top: 40px;
+            box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            padding: 0 20px;
+        }
+
+        .footer-section {
+            padding: 20px;
+        }
+
+        .footer-section h3 {
+            color: #38bdf8;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background: #38bdf8;
+        }
+
+        .footer-section p {
+            color: #e2e8f0;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: #e2e8f0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-section ul li a:hover {
+            color: #38bdf8;
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.1);
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: #38bdf8;
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-bottom p {
+            color: #e2e8f0;
+            margin: 5px 0;
+        }
+
+        .footer-bottom a {
+            color: #38bdf8;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-bottom a:hover {
+            color: #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+
+    </style>
+</head>
+<body>
+    
+
+        <section class="hero">
+            <div><video autoplay loop muted plays-inline>
+                <source src="home1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            </div>
+            <div class="hero-content">
+                
+                <h2>Symbol Of Trust</h2>
+                <p>THE MEDICAL EMERGENCY SOLUTION</p>
+                <div class="buttons">
+                    <a href="myprofile.html">Patient login</a>
+                    <a href="doclogin.html">Doctor login</a>
+                    <a href="h_login">Hospital login</a>
+                    <a href="buynfc.html">Get your NFC</a>
+                </div>
+            </div> 
+        </section>
+    <script>
+        window.intercomSettings = {
+          api_base: "https://api-iam.intercom.io",
+          app_id: "y07has3q",
+        };
+      </script>
+      
+      
+      <script>
+        // We pre-filled your app ID in the widget URL: 'https://widget.intercom.io/widget/y07has3q'
+        (function(){var w=window;var ic=w.Intercom;if(typeof ic==="function"){ic('reattach_activator');ic('update',w.intercomSettings);}else{var d=document;var i=function(){i.c(arguments);};i.q=[];i.c=function(args){i.q.push(args);};w.Intercom=i;var l=function(){var s=d.createElement('script');s.type='text/javascript';s.async=true;s.src='https://widget.intercom.io/widget/y07has3q';var x=d.getElementsByTagName('script')[0];x.parentNode.insertBefore(s,x);};if(document.readyState==='complete'){l();}else if(w.attachEvent){w.attachEvent('onload',l);}else{w.addEventListener('load',l,false);}}})();
+      </script>
+ 
+</body> 
+
+    
+<body>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About SafeHarbour</h3>
+                <p>Your trusted partner in medical emergency solutions. We provide seamless access to healthcare services and emergency response systems.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">📱</a>
+                    <a href="#" aria-label="Twitter">💬</a>
+                    <a href="#" aria-label="LinkedIn">📧</a>
+                </div>
+            </div>
+
+            <body>
+                <footer class="footer">
+                    <div class="footer-content">
+                        <div class="footer-section">
+                            <h3>About SafeHarbour</h3>
+                            <p>Your trusted partner in medical emergency solutions. We provide seamless access to healthcare services and emergency response systems.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook">📱</a>
+                                <a href="#" aria-label="Twitter">💬</a>
+                                <a href="#" aria-label="LinkedIn">📧</a>
+                            </div>
+                        </div>
+            
+                        <div class="footer-section">
+                            <h3>Quick Links</h3>
+                            <ul>
+                                <li><a href="home.html">Home</a></li>
+                                <li><a href="aboutus.html">About Us</a></li>
+                                <li><a href="nearbydoc.html">Find a Doctor</a></li>
+                                <li><a href="nearbyhospital.html">Find a Hospital</a></li>
+                                <li><a href="buynfc.html">Get NFC</a></li>
+                            </ul>
+                        </div>
+            

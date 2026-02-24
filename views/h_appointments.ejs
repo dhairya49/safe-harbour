@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHarbour - Appointments</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+            color: #333;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #3a7bd5;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #3a7bd5;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <a href="home.html">SafeHarbour</a>
+        </div>
+        <ul class="navbar-nav">
+            <li><a href="/h_home">Dashboard</a></li>
+            <li><a href="/h_appointment">Appointments</a></li>
+            <li><a href="/h_contactus">Contactus</a></li>
+            <li><a href="/h_profile">Profile</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2>Hospital Appointments</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Patient Name</th>
+                    <th>Patient Email</th>
+                    <th>Doctor Name</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Reference</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% if (appointments && appointments.length > 0) { %>
+                    <% appointments.forEach(appointment => { %>
+                        <tr>
+                            <td><%= appointment.patientName %></td>
+                            <td><%= appointment.patientEmail %></td>
+                            <td><%= appointment.doctorName %></td>
+                            <td><%= appointment.date %></td>
+                            <td><%= appointment.time %></td>
+                            <td><%= appointment.reference %></td>
+                        </tr>
+                    <% }); %>
+                <% } else { %>
+                    <tr>
+                        <td colspan="6" style="text-align:center;">No Appointments Found</td>
+                    </tr>
+                <% } %>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

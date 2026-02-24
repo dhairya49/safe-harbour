@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Signup</title>
+    <link rel="stylesheet" href="/hospital.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Hospital Signup</h2>
+        <form action="/signup" method="POST">
+            <input type="email" name="email" placeholder="Hospital Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+            <input type="text" name="hospitalName" placeholder="Hospital Name" required>
+            <input type="text" name="hospitalNumber" placeholder="Contact Number" required>
+            <input type="text" name="specialty" placeholder="Specialty Treatment" required>
+            <input type="number" name="numDoctors" placeholder="Number of Doctors" min="1" required>
+            <div id="doctorDetails"></div>
+            <textarea name="address" placeholder="Hospital Address" required></textarea>
+            <button type="submit">Register</button>
+        </form>
+        <% if (errorMessage) { %>
+            <p style="color: red;"><%= errorMessage %></p>
+        <% } %>
+        <p>Already have an account? <a href="/login">Login</a></p>
+    </div>
+
+    <script>
+        document.querySelector("input[name='numDoctors']").addEventListener("change", function () {
+            const numDoctors = this.value;
+            const doctorDetails = document.getElementById("doctorDetails");
+            doctorDetails.innerHTML = "";
+            for (let i = 0; i < numDoctors; i++) {
+                doctorDetails.innerHTML += `
+                    <input type="text" name="doctorNames[]" placeholder="Doctor ${i + 1} Name" required>
+                    <input type="text" name="doctorTreatments[]" placeholder="Doctor ${i + 1} Treatment" required>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Profile</title>
+    <link rel="stylesheet" href="/hospital.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Hospital Profile</h2>
+        <p><strong>Hospital Name:</strong> <%= hospital.hospitalName %></p>
+        <p><strong>Email:</strong> <%= hospital.email %></p>
+        <p><strong>Contact Number:</strong> <%= hospital.hospitalNumber %></p>
+        <p><strong>Specialty:</strong> <%= hospital.specialty %></p>
+        <p><strong>Address:</strong> <%= hospital.address %></p>
+
+        <h3>Doctors</h3>
+        <ul>
+            <% hospital.doctors.forEach(doctor => { %>
+                <li><strong>Name:</strong> <%= doctor.name %>, <strong>Treatment:</strong> <%= doctor.treatment %></li>
+            <% }) %>
+        </ul>
+
+        <a href="/edit-profile" class="btn">Edit Profile</a> <!-- Edit button -->
+        <a href="/logout" class="btn">Logout</a>
+    </div>
+</body>
+</html>

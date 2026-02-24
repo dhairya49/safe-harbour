@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYC and Approval Pages</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9fbfd;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #0d6efd;
+            padding: 1.5rem;
+            text-align: center;
+            font-size: 1.8rem;
+            font-weight: bold;
+            border-bottom: 1px solid #e0e0e0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: #0d6efd;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .options {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 2rem;
+        }
+
+        .options button {
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            border-radius: 12px;
+            background-color: #0d6efd;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .options button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        .options button:active {
+            transform: scale(0.98);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        label {
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 0.5rem;
+        }
+
+        input {
+            padding: 1rem;
+            font-size: 1rem;
+            border-radius: 12px;
+            border: 1px solid #ddd;
+            background-color: #f9fafc;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+
+        input:focus {
+            border: 1px solid #0d6efd;
+            box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+        }
+
+        input::placeholder {
+            color: #bbb;
+        }
+
+        button {
+            padding: 1rem;
+            font-size: 1.2rem;
+            border-radius: 12px;
+            background-color: #0d6efd;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        p {
+            font-size: 1rem;
+            color: #666;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.6rem;
+            }
+
+            button {
+                padding: 0.8rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        KYC and Approval Pages
+    </header>
+
+    <!-- Landing Page with Options -->
+    <div class="container" id="landingPage">
+        <h2>Select Verification Type</h2>
+        <div class="options">
+            <button id="hospitalOption">Hospital</button>
+            <button id="doctorOption">Doctor</button>
+        </div>
+    </div>
+
+    <!-- KYC Page for Hospital -->
+    <div class="container" id="hospitalKYC" style="display: none;">
+        <h2>Hospital Verification</h2>
+        <form id="hospitalForm" action="/kyc/upload/hospital" method="POST" enctype="multipart/form-data">
+            <p>Email</p>
+            <input type="email" name="email" required>
+            <p></p>
+            <input type="file" name="hospitalAadhar" required>
+            <p></p>
+            <input type="file" name="ownershipProof" required>
+            <p></p>
+            <input type="file" name="registrationCert" required>
+            <p></p>
+            <input type="file" name="pharmacyReg" required>
+            <p></p>
+            <input type="file" name="occupancyCert" required>
+            <p></p>
+            <input type="file" name="completionCert" required>
+            <p></p>
+            <input type="file" name="fireNOC" required>
+            <p></p>
+            <input type="file" name="incomeTaxPAN" required>
+            <p></p>
+            <input type="file" name="doctorRegistration" required>
+            <p></p>
+            <input type="file" name="nurseQualifications" required>
+            <p></p>
+            <input type="file" name="dentistQualifications" required>
+            <p></p>
+            <input type="file" name="psychologistLicense" required>
+            <p></p>
+            <input type="file" name="therapistQualifications" required>
+            <p></p>
+            <input type="file" name="psychiatricLicense" required>
+            <p></p>
+            <input type="file" name="bloodBankLicense" required>
+            <p></p>
+            <input type="file" name="mtpRegistration" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- KYC Page for Doctor -->
+    <div class="container" id="doctorKYC" style="display: none;">
+        <h2>Doctor Verification</h2>
+        <form id="doctorForm" action="/kyc/upload/doctor" method="POST" enctype="multipart/form-data">
+            <p>Email</p>
+            <input type="email" name="email" required>
+            <p>Adhar Card</p>
+            <input type="file" name="doctorAadhar" required>
+            <p>Pharmacy Registration</p>
+            <input type="file" name="pharmacyReg" required>
+            <p>Occuopancy Certificate</p>
+            <input type="file" name="occupancyCert" required>
+            <p>Completion Certificate</p>
+            <input type="file" name="completionCert" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Wait for Approval Page -->
+    <div class="container" id="waitApproval" style="display: none;">
+        <h2>Wait for Approval</h2>
+        <p>Your verification is under review. Please wait for approval from the concerned authority.</p>
+    </div>
+
+    <script>
+        const landingPage = document.getElementById('landingPage');
+        const hospitalKYC = document.getElementById('hospitalKYC');
+        const doctorKYC = document.getElementById('doctorKYC');
+        const waitApproval = document.getElementById('waitApproval');
+
+        document.getElementById('hospitalOption').addEventListener('click', () => {
+            landingPage.style.display = 'none';
+            hospitalKYC.style.display = 'block';
+        });
+
+        document.getElementById('doctorOption').addEventListener('click', () => {
+            landingPage.style.display = 'none';
+            doctorKYC.style.display = 'block';
+        });
+
+        document.getElementById('hospitalForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(e.target); // Collect form data
+
+            try {
+                const response = await axios.post('/kyc/upload/hospital', formData, {
+                    headers: {
+                        'Content-Type': 'multipart/form-data',
+                    },
+                });
+
+                if (response.data.success) {
+                    alert('Hospital KYC submitted successfully.');
+                    e.target.reset();
+                    hospitalKYC.style.display = 'none';
+                    waitApproval.style.display = 'block';
+                } else {
+                    alert(`Error: ${response.data.message}`);
+                }
+            } catch (error) {
+                console.error('Error submitting hospital form:', error);
+                alert('An error occurred while submitting the form.');
+            }
+        });
+
+        document.getElementById('doctorForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(e.target); // Collect form data
+
+            try {
+                const response = await axios.post('/kyc/upload/doctor', formData, {
+                    headers: {
+                        'Content-Type': 'multipart/form-data',
+                    },
+                });
+
+                if (response.data.success) {
+                    alert('Doctor KYC submitted successfully.');
+                    e.target.reset();
+                    doctorKYC.style.display = 'none';
+                    waitApproval.style.display = 'block';
+                } else {
+                    alert(`Error: ${response.data.message}`);
+                }
+            } catch (error) {
+                console.error('Error submitting doctor form:', error);
+                alert('An error occurred while submitting the form.');
+            }
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</body>
+</html>

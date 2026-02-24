@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySafeID Product Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      background-color: black;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      font-size: 16px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    header .right {
+      display: flex;
+      align-items: center;
+    }
+
+    header .right a {
+      margin-right: 10px;
+    }
+
+    .navbar {
+    
+    background: linear-gradient(90deg, #000000, #020a00);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px 8px 0 0; /* Only top corners rounded */
+    flex-wrap: wrap;
+}
+
+.navbar-brand a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-nav li {
+    position: relative;
+}
+
+.navbar-nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+    background: #f0f0f0;
+    color: #4a148c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-nav a:hover,
+.navbar-nav a:focus {
+    color: #ffffff;
+    background: #7b1fa2;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #ab47bc;
+    transition: width 0.3s;
+}
+
+.navbar-nav a:hover::after {
+    width: 100%;
+}
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+    .image-gallery {
+      flex: 1;
+      margin-right: 20px;
+    }
+
+    .image-gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-details {
+      flex: 1.5;
+    }
+
+    .product-details h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .rating span {
+      color: #FFD700;
+      margin-right: 5px;
+    }
+
+    .description {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .add-to-cart {
+      display: block;
+      padding: 10px 20px;
+      font-size: 16px;
+      color: white;
+      background-color: black;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    .dropdown {
+      margin-bottom: 20px;
+    }
+
+    .dropdown h3 {
+      font-size: 18px;
+      margin: 0;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dropdown h3::after {
+      content: '\25BC';
+      font-size: 12px;
+    }
+
+    .dropdown-content {
+      display: none;
+      margin-top: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .dropdown-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">
+        <a href="home.html">SafeHarbour</a>
+    </div>
+    <ul class="navbar-nav">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <li><a href="nearbydoc.html">Nearby Doctors</a></li>
+        <li><a href="nearbyhospital.html">Nearby Hospitals</a></li>
+        <li><a href="myprofile.html">My Profile</a></li>
+    </ul>
+</nav>
+
+<header>
+    <title>SafeHarbour</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap">
+  <div class="right">
+    <!-- <a href="signup.html">Sign Up</a>
+    <a href="#">Login</a> -->
+    
+  </div>
+</header>
+
+<div class="container">
+  <div class="image-gallery">
+    <img src="https://www.voltt.in/api/assets/uploads/products/1709543642allcards1page-0004.jpg" alt="Product Image">
+  </div>
+  <div class="product-details">
+    <h1>MySafeId</h1>
+    <div class="price">MRP: ₹1,200</div>
+    <div class="rating">
+      <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span> (146 Reviews)
+    </div>
+    <p class="description">The very lightweight, unique-shaped, limited-edition carbon fiber card makes you stand out. Get yours now!</p>
+    <button class="add-to-cart" onclick="window.location.href='https://rzp.io/rzp/sLAlcRvx'">Buy My NFC</button>
+
+    <div class="dropdown">
+      <h3 onclick="toggleDropdown('product-info')">Product Information</h3>
+      <div id="product-info" class="dropdown-content">
+        <p>MySafe ID is a durable, waterproof, and NFC-enabled health card made from high-quality polycarbonate material, ensuring long-lasting use without wear and tear. Designed to withstand daily handling, heat, and moisture, it remains functional even in extreme conditions. The embedded NFC chip is securely sealed, making it resistant to scratches and physical damage. Lightweight and portable, MySafe ID fits easily in a wallet, keychain, or wristband for quick access during emergencies. Built for reliability, it ensures instant medical data retrieval whenever and wherever needed, providing lifesaving support in critical situations.</p>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <h3 onclick="toggleDropdown('money-back')">Money Back Guarantee</h3>
+      <div id="money-back" class="dropdown-content">
+        <p>We stand by the quality and reliability of MySafe ID. If you experience any defects or issues with functionality within 30 days of purchase, we offer a 100% money-back guarantee —no questions asked. Our goal is to ensure that every user receives a durable, secure, and fully functional product. If you’re not satisfied, simply contact our SafeHarbour Help Center, and we’ll process your refund or replacement hassle-free. Your safety and satisfaction are our top priorities!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDropdown(id) {
+    const content = document.getElementById(id);
+    content.classList.toggle('active');
+  }
+</script>
+
+</body>
+</html>

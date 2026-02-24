@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: #f0f2f5;
+            padding-top: 80px;
+        }
+
+        .navbar {
+            width: 100%;
+            background: linear-gradient(90deg, #000000, #020a00);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        .navbar-brand a {
+            text-decoration: none;
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .navbar-nav {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        .navbar-nav a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            font-weight: 400;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .navbar-nav a:hover {
+            background: #333;
+        }
+
+        .intro {
+            max-width: 900px;
+            text-align: center;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+        }
+
+        .intro h2 {
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .intro p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .team-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 40px;
+            width: 90%;
+            max-width: 1000px;
+            text-align: center;
+        }
+
+        .team-member {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-member img {
+            width: 100%;
+            max-width: 150px;
+            border-radius: 50%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-member p {
+            margin-top: 10px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .team-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .team-container {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <a href="home.html">SafeHarbour</a>
+        </div>
+        <ul class="navbar-nav">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+            <li><a href="nearbydoc.html">Nearby Doctors</a></li>
+            <li><a href="nearbyhospital.html">Nearby Hospitals</a></li>
+            <li><a href="myprofile.html">My Profile</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="intro">
+            <h2>Welcome to SafeHarbour</h2>
+            <p>At SafeHarbour, we are dedicated to making healthcare fast, secure, and accessible when every second counts. Our NFC-enabled digital health card, MySafe ID, ensures instant access to critical health records in emergencies.</p>
+            <p>By connecting patients, doctors, and hospitals seamlessly, we streamline hospital admissions, enhance emergency response, and eliminate paperwork. Our mission is to bridge the gap between medical professionals and life-saving information.</p>
+            <p>Join us in revolutionizing smart healthcare—because when it comes to health, time is everything.</p>
+        </section>
+    </main>
+    
+    <div class="team-container">
+        <div class="team-member">
+            <img src="tej.jpg" alt="Tej Gohil">
+            <p>Tej Gohil</p>
+            <p>Project Mentor</p>
+        </div>
+        <div class="team-member">
+            <img src="dh.jpg" alt="Dhairya Patel">
+            <p>Dhairya Patel</p>
+            <p>Full- Stack Developer</p>
+        </div>
+        <div class="team-member">
+            <img src="g.jpg" alt="Gazal Shah">
+            <p>Gazal Shah</p>
+            <p>Full-Stack Developer</p>
+        </div>
+        <div class="team-member">
+            <img src="jay.jpg" alt="Jayraj Vaghela">
+            <p>Jayraj Vaghela</p>
+            <p>Full-stack Developer</p>
+        </div>
+        <div class="team-member">
+            <img src="siddhsoni.jpg" alt="Siddh Soni">
+            <p>Siddh Soni</p>
+            <p>Frontend Developer</p>
+        </div>
+        <div class="team-member">
+            <img src="m.jpg" alt="Maharudrasinh Jetavat">
+            <p>Maharudrasinh Jetavat</p>
+            <p>Research & Development</p>
+        </div>
+        <div class="team-member">
+            <img src="sidd.jpg" alt="Sidhrajsinh Chauhan">
+            <p>Sidhrajsinh Chauhan</p>
+            <p>Frontend Developer</p>
+        </div>
+        <div class="team-member">
+            <img src="ha.jpg" alt="Harshita Tiwari">
+            <p>Harshita Tiwari</p>
+            <p>Frontend Developer</p>
+        </div>
+    </div>
+</body>
+</html>
